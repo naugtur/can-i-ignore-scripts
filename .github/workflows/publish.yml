@@ -32,6 +32,6 @@ jobs:
         registry-url: 'https://registry.npmjs.org'
 
     - name: upgrade npm
-      run: npm i -g npm@latest
+      run: npm i -g npm@latest --min-release-age=3
 
     - run: npm stage publish --provenance
